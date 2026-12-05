@@ -73,7 +73,7 @@ a:hover {
 }
 
 /* --------------------------------------------------------------------------
-   3. Interactive Control Header (Desktop & Mobile Responsive)
+   3. Interactive Control Header (Desktop View)
    -------------------------------------------------------------------------- */
 .control-header {
     position: fixed;
@@ -786,52 +786,11 @@ body.show-all .timeline-item {
    -------------------------------------------------------------------------- */
 @media (max-width: 900px) {
     body {
-        padding-top: 98px; /* Space for compact 2-row mobile control bar */
+        padding-top: 0 !important; /* Remove top gap when bar is hidden */
     }
 
-    /* Keep control bar accessible & scrollable on mobile */
     .control-header {
-        display: flex !important;
-        min-height: auto;
-    }
-
-    .control-container {
-        padding: 8px 14px;
-        flex-wrap: wrap;
-        gap: 8px;
-    }
-
-    .logo-text {
-        font-size: 15px;
-    }
-
-    .btn-print {
-        padding: 6px 12px;
-        font-size: 12px;
-        margin-left: auto;
-    }
-
-    .header-switchers {
-        order: 3;
-        width: 100%;
-        gap: 10px;
-        overflow-x: auto;
-        padding-bottom: 2px;
-        -webkit-overflow-scrolling: touch;
-        scrollbar-width: none;
-    }
-
-    .header-switchers::-webkit-scrollbar {
-        display: none;
-    }
-
-    .switcher-label {
-        display: none; /* Save horizontal space on mobile */
-    }
-
-    .btn-toggle, .btn-layout {
-        padding: 6px 11px;
-        font-size: 11.5px;
+        display: none !important; /* Hide customization bar on mobile/tablet */
     }
 
     .cv-wrapper {
