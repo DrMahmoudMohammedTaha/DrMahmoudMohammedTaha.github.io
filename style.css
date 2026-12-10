@@ -178,6 +178,7 @@ a:hover {
     font-size: 13px;
     cursor: pointer;
     white-space: nowrap;
+    text-decoration: none;
     box-shadow: var(--shadow-sm);
     transition: all var(--transition-fast);
 }
@@ -186,6 +187,14 @@ a:hover {
     background-color: var(--accent-light);
     color: var(--accent-color);
     transform: translateY(-1px);
+    text-decoration: none;
+}
+
+/* Desktop: Download CV lives in the top bar, so hide the header copy */
+@media screen and (min-width: 901px) {
+    .cv-header .header-actions {
+        display: none;
+    }
 }
 
 /* --------------------------------------------------------------------------
